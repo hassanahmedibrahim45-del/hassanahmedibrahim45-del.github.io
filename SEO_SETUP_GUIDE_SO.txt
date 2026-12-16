@@ -1,0 +1,37 @@
+HASSAN REAL ESTATE — SEO SETUP GUIDE
+====================================
+
+SEO updates included:
+- Unique page titles and meta descriptions on all 6 HTML pages.
+- Canonical URLs and Open Graph metadata using the current Workers.dev URL.
+- Organization structured data without inventing a physical office address.
+- sitemap.xml and robots.txt.
+- Contact page now correctly says the business is online-only.
+
+IMPORTANT — DOMAIN NOT YET OWNED
+The canonical URLs and sitemap currently use:
+https://wild-butterfly-167a.xasanaxmedibrahim12.workers.dev
+When you buy a custom domain, these URLs must be changed to that domain and the sitemap resubmitted.
+
+GOOGLE SEARCH CONSOLE
+1. Sign in at https://search.google.com/search-console/ using your Google account.
+2. Choose URL-prefix property.
+3. Enter the current website URL exactly: https://wild-butterfly-167a.xasanaxmedibrahim12.workers.dev/
+4. Complete Google's ownership verification.
+5. Open Sitemaps and submit: sitemap.xml
+6. Use URL Inspection to request indexing for the homepage and important pages.
+
+DOMAIN SUGGESTION
+Preferred name to check: hassanrealestate.com
+This name is only a suggestion; availability has not been checked or reserved.
+Cloudflare's published .com registration/renewal price is currently listed as $11.17. Actual checkout, taxes, availability and account requirements may differ.
+https://pricing.registrar.cloudflare.com/
+
+CONTENT TO ADD BEFORE SEO PROMOTION
+- Replace sample property cards with real, verified listings only.
+- Add original photos with permission and descriptive ALT text.
+- Add real property locations, prices and contact details only after verification.
+- Do not add a fake office address or create an ineligible Google Business Profile.
+- Ask real customers for honest reviews only after genuine transactions.
+
+SEO DOES NOT GUARANTEE rankings or a specific number of visitors.
