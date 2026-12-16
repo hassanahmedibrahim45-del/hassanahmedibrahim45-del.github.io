@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wild-butterfly-167a.xasanaxmedibrahim12.workers.dev/sitemap.xml
